@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: woodside-habitat
+    runtime: node
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: woodside-storage
+      mountPath: /var/lib/woodside
+      sizeGB: 2
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: WOODSIDE_STORAGE_DIR
+        value: /var/lib/woodside
+      - key: WOODSIDE_SESSION_SECRET
+        generateValue: true
+      - key: WOODSIDE_OWNER_PASSCODE
+        value: woodside2010
