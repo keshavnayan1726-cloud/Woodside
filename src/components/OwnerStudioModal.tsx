@@ -70,12 +70,12 @@ export function OwnerStudioModal({
   const [prodMat, setProdMat] = useState('CenturyPly BWP + Action Tesa HDHMR');
   const [prodHw, setProdHw] = useState('Hettich Germany Soft-Close');
   const [prodDesc, setProdDesc] = useState('');
-  const [prodImg, setProdImg] = useState('/media/luxury-modular-kitchen.jpg');
+  const [prodImg, setProdImg] = useState('./media/luxury-modular-kitchen.jpg');
 
   // Instagram form
   const [igTitle, setIgTitle] = useState('');
   const [igUrl, setIgUrl] = useState('https://www.instagram.com/woodsideluxurykitchenwardrobe/');
-  const [igMediaUrl, setIgMediaUrl] = useState('/media/reel-craftsmanship-1.mp4');
+  const [igMediaUrl, setIgMediaUrl] = useState('./media/reel-craftsmanship-1.mp4');
   const [igType, setIgType] = useState<'reel' | 'photo'>('reel');
   const [igTag, setIgTag] = useState('Modular Kitchens');
   const [igCaption, setIgCaption] = useState('');
@@ -85,7 +85,7 @@ export function OwnerStudioModal({
   const [dispatchHeadline, setDispatchHeadline] = useState('');
   const [dispatchAuthor, setDispatchAuthor] = useState('Priyansh & Deepali');
   const [dispatchTag, setDispatchTag] = useState('Studio News');
-  const [dispatchImg, setDispatchImg] = useState('/media/interior-heritage-arch.jpg');
+  const [dispatchImg, setDispatchImg] = useState('./media/interior-heritage-arch.jpg');
   const [dispatchStory, setDispatchStory] = useState('');
   const [newPass, setNewPass] = useState('');
 
@@ -95,7 +95,7 @@ export function OwnerStudioModal({
   const [projLoc, setProjLoc] = useState('Gurugram NCR');
   const [projArea, setProjArea] = useState('4,200 sq. ft.');
   const [projScope, setProjScope] = useState('Modular Kitchen, Wardrobes & Furniture');
-  const [projImg, setProjImg] = useState('/media/project-staircase-villa.png');
+  const [projImg, setProjImg] = useState('./media/project-staircase-villa.png');
   const [projDesc, setProjDesc] = useState('');
 
   useEffect(() => {
@@ -538,7 +538,7 @@ export function OwnerStudioModal({
                           title: igTitle,
                           instagram_url: igUrl,
                           media_url: igMediaUrl,
-                          poster_url: igMediaUrl.endsWith('.mp4') ? '/media/luxury-modular-kitchen.jpg' : igMediaUrl,
+                          poster_url: igMediaUrl.endsWith('.mp4') ? './media/luxury-modular-kitchen.jpg' : igMediaUrl,
                           media_type: igType,
                           category_tag: igTag,
                           caption: igCaption,

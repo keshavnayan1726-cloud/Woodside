@@ -95,7 +95,7 @@ export function FactoryMaterials({ brand, partners, onScrollTo }: FactoryMateria
           <div className="card-luxe p-3 sm:p-4">
             <div className="relative aspect-[16/10] overflow-hidden border hairline">
               <img
-                src={brand.factoryPhotoUrl || '/media/factory-cnc-milling.jpg'}
+                src={brand.factoryPhotoUrl || './media/factory-cnc-milling.jpg'}
                 alt="Woodside Habitat 50,000 sq. ft. CNC woodworking manufactory in Gurugram"
                 className="w-full h-full object-cover"
               />

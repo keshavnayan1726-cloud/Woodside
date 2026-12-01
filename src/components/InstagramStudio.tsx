@@ -111,7 +111,7 @@ export function InstagramStudio({ brand, posts, onOpenOwnerUpload }: InstagramSt
               >
                 <div className="relative aspect-[4/5] overflow-hidden bg-[#100206]">
                   <img
-                    src={hasVideo ? post.poster_url || '/media/luxury-modular-kitchen.jpg' : post.media_url}
+                    src={hasVideo ? post.poster_url || './media/luxury-modular-kitchen.jpg' : post.media_url}
                     alt={post.title}
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

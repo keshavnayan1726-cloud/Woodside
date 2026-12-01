@@ -19,7 +19,7 @@ export function FoundersSection({ brand, updates, onOpenOwnerStudio, onBookMeet 
           <div className="card-luxe p-3 sm:p-4">
             <div className="relative aspect-[4/3] overflow-hidden border hairline bg-[#100206]">
               <img
-                src={brand.foundersPhotoUrl || '/media/interior-heritage-arch.jpg'}
+                src={brand.foundersPhotoUrl || './media/interior-heritage-arch.jpg'}
                 alt="Woodside Habitat Founders Studio — Priyansh Dhawan & Deepali Madhwani"
                 className="w-full h-full object-cover"
               />
